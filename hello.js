@@ -11,9 +11,12 @@ const readings = [
   { name: "Monstera", moisture: 22 },
   { name: "Snake Plant", moisture: 15 },
   { name: "Pothos", moisture: 64 },
+  { name: "Peace Lily", moisture: 18 },
+  { name: "Aloe Vera", moisture: 30 },
+  { name: "Spider Man", moisture: 25 },
 ];
 
-// I changed the condition so it will only show plants that have less than 30 moisture.
+// Plants below 30 need water, but exactly 30 does not need water yet.
 function needsWater(list) {
   return list.filter((p) => p.moisture < 30);
 }
